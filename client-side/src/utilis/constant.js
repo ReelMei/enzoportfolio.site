@@ -14,7 +14,7 @@ export const PERSONAL_INFO = {
 
 export const SOCIAL_LINKS = {
     github: 'https://github.com/ReelMei',
-    twiiter: '',
+    twiiter: 'https://x.com/reelenzoo?s=11',
     linkedIn: 'www.linkedin.com/in/ibrahim-babatunde-364566348',
 
 }

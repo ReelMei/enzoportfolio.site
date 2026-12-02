@@ -2,10 +2,11 @@ import React, { useEffect, useState } from 'react'
 import { FaCode, FaWindowClose } from "react-icons/fa";
 import { MdOutlineClose } from "react-icons/md";
 import { GiHamburgerMenu } from "react-icons/gi";
+import { FiMoon, FiSun } from 'react-icons/fi'
 import {NAV_LINKS, PERSONAL_INFO} from '../../utilis/constant'
 import { scrollToSection, useScrollSpy } from '../../hooks/useScrollSpy';
 
-const Navbar = () => {
+const Navbar = ({ theme, onThemeToggle }) => {
 
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
@@ -69,6 +70,16 @@ const Navbar = () => {
 
            </div>
 
+           <button
+             type='button'
+             onClick={onThemeToggle}
+             aria-label={`Switch to ${theme === 'dark' ? 'light' : 'dark'} mode`}
+             title={`Switch to ${theme === 'dark' ? 'light' : 'dark'} mode`}
+             className='inline-flex h-11 w-11 items-center justify-center rounded-full border border-white/10 bg-white/5 text-white/80 transition-colors hover:border-primary/40 hover:text-primary'
+           >
+             {theme === 'dark' ? <FiSun className='w-4 h-4' /> : <FiMoon className='w-4 h-4' />}
+           </button>
+
 
              {/* MOBILE BUTT0N RESPONSIVENESS */}
 
@@ -94,7 +105,7 @@ const Navbar = () => {
             </button>
           ))}
 
-          <button onClick={() => handleNavClick('contact')} className='w-full bg-amber-700 text-black font-medium rounded-2xl px-7 py-3.5 '>
+          <button onClick={() => handleNavClick('contact')} className='w-full bg-primary text-black font-medium rounded-2xl px-7 py-3.5 '>
             Hire Me
           </button>
 

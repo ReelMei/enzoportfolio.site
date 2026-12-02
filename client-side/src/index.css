@@ -64,6 +64,7 @@
     to {
       opacity: 1;
     }
+
   }
 
   @keyframes pulse {
@@ -115,4 +116,24 @@
   }
 
 
+}
+
+[data-theme='light'] {
+  --color-black: #f5f4f0;
+  --color-white: #1d1d1d;
+  --color-primary: #9a5c00;
+  color: var(--color-white);
+  color-scheme: light;
+}
+
+[data-theme='dark'] {
+  color-scheme: dark;
+}
+
+[data-theme='light'] .bg-white {
+  background-color: #ffffff;
+}
+
+[data-theme='light'] .text-black {
+  color: #1d1d1d;
 }

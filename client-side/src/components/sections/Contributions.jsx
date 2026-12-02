@@ -44,6 +44,16 @@ const contributions = [
     accent: 'from-purple-700/80 via-purple-500/40 to-transparent',
     link: '#',
   },
+  {
+    id: 5,
+    name: 'Solobiz',
+    role: 'Co-Founder, Frontend Developer',
+    description:
+      'Contributed to the Solobiz product experience, helping improve its interface and delivering a polished, user-focused digital experience.',
+    stack: ['Frontend', 'UI Design', 'Product Experience', 'Collaboration'],
+    accent: 'from-sky-500/80 via-blue-400/30 to-transparent',
+    link: 'https://solobiz.dev/',
+  },
 ]
 
 const Contributions = () => {
