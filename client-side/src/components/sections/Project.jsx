@@ -134,6 +134,19 @@ const projects = [
     liveUrl: 'https://legitanit.vercel.app/',
     githubUrl: 'https://github.com/ReelMei/legitanit'
   },
+  {
+    id: 11,
+    title: 'Digital Invoice',
+    category: 'Web App',
+    status: 'Live',
+    year: '2026',
+    description:
+      'An admin sales management app for recording and tracking sales, then issuing invoices to customers.',
+    stack: ['React', 'Node.js', 'Express.js', 'PostgreSQL', 'Tailwind CSS', 'Zod', 'JWT', 'Helmet'],
+    accent: 'from-emerald-500/80 via-teal-400/30 to-transparent',
+    liveUrl: 'https://invoices.rokiberry.store',
+    githubUrl: 'https://github.com/ReelMei/Digital-Invoice',
+  },
 ]
 
 const categories = ['All', 'Web App', 'Frontend', 'Backend']
